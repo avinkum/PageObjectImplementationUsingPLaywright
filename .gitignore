@@ -1,0 +1,9 @@
+node_modules/
+.playwright-report/
+test-results/
+.vscode/
+.DS_Store
+.env
+dist/
+coverage/
+*.log
